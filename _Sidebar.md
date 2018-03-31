@@ -1,4 +1,4 @@
-#### Docs ^2.0.0
+#### Docs 2.0.0
 
 * [Setup](//github.com/jedrzejchalubek/glidejs/wiki/Setup)
 * [Options](//github.com/jedrzejchalubek/glidejs/wiki/Options)
