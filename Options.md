@@ -15,11 +15,11 @@ Slider type. Available types:
 * @default: `horizontal` 
 * @type: `String`
 
-> It has no effect when type is slideshow
+> It has no effect when the type is a `slideshow`
 
 Slider moving mode. Available modes:
-* horizontal: move on X axis
-* vertical: move on Y axis
+* horizontal: move on the X axis
+* vertical: move on the Y axis
 
 ---
 
@@ -28,7 +28,7 @@ Slider moving mode. Available modes:
 * @default: `4000`
 * @type: `Number`
 
-Auto change slides after specifed interval. False for turning off autoplay.
+Auto change slides after a specified interval. False for turning off autoplay.
 
 ---
 
@@ -37,7 +37,7 @@ Auto change slides after specifed interval. False for turning off autoplay.
 * @default: `1`
 * @type: `Number`
 
-Start slider at specifed slide number.
+Start slider at specified slide number.
 
 ---
 
@@ -46,9 +46,9 @@ Start slider at specifed slide number.
 * @default: `0`
 * @type: `Number, String`
 
-> It has no effect when type is slideshow
+> It has no effect when the type is a `slideshow`
 
-Left and right padding on current view. Neighbours of current slide are visible. Can be number, percentage or pixels.
+Left and right padding on the current view. Neighbors of the current slide are visible. Can be number, percentage or pixels.
 
 ---
 
@@ -57,9 +57,9 @@ Left and right padding on current view. Neighbours of current slide are visible.
 * @default: `true`
 * @type: `Boolean`
 
-> It has no effect when type is slideshow
+> It has no effect when the type is a `slideshow`
 
-Current slide always in center of track.
+Current slide always in the center of a track.
 
 ---
 
@@ -95,7 +95,7 @@ Change slide on left/right keyboard arrow press.
 * @default: `80`
 * @type: `Number`
 
-Minimal touch-swipe distance needed to change slide. False for turning off touch.
+The minimal touch-swipe distance needed to change the slide. False for turning off a touch.
 
 ---
 
@@ -104,7 +104,7 @@ Minimal touch-swipe distance needed to change slide. False for turning off touch
 * @default: `120`
 * @type: `Number`
 
-Minimal mouse drag distance needed to change slide. False for turning off mouse drag.
+Minimal mouse drag distance needed to change the slide. False for turning off mouse drag.
 
 ---
 
@@ -175,7 +175,7 @@ Callback that fires before slider init. Slider base element is passed to the fun
 * @default: `function(event) {}`
 * @type: `Function`
 
-Callback that fires after slider init. Event data is passed as parameter.
+Callback that fires after slider init. Event data is passed as the parameter.
 
 ---
 
@@ -184,7 +184,7 @@ Callback that fires after slider init. Event data is passed as parameter.
 * @default: `function(event) {}`
 * @type: `Function`
 
-Callback that fires after transition. Event data is passed as parameter.
+Callback that fires after a transition. Event data is passed as the parameter.
 
 ---
 
@@ -193,7 +193,7 @@ Callback that fires after transition. Event data is passed as parameter.
 * @default: `function(event) {}`
 * @type: `Function`
 
-Callback that fires before transition. Event data is passed as parameter.
+Callback that fires before a transition. Event data is passed as the parameter.
 
 ---
 
@@ -202,7 +202,7 @@ Callback that fires before transition. Event data is passed as parameter.
 * @default: `function(event) {}`
 * @type: `Function`
 
-Callback that fires on start of touch/drag. Event data is passed as parameter.
+Callback that fires on the start of touch/drag. Event data is passed as the parameter.
 
 ---
 
@@ -211,7 +211,7 @@ Callback that fires on start of touch/drag. Event data is passed as parameter.
 * @default: `function(event) {}`
 * @type: `Function`
 
-Callback that fires on end of touch/drag. Event data is passed as parameter.
+Callback that fires on end of touch/drag. Event data is passed as the parameter.
 
 ---
 
@@ -220,4 +220,4 @@ Callback that fires on end of touch/drag. Event data is passed as parameter.
 * @default: `function(event) {}`
 * @type: `Function`
 
-Callback that fires on end of touch/drag. Event data is passed as parameter.
+Callback that fires on end of touch/drag. Event data is passed as the parameter.
