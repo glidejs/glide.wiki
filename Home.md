@@ -1,5 +1,3 @@
-## Glide.js
-
 > Wiki contains archived documentation for Glide.js in version `^2.0.0`. Visit [https://glidejs.com](//glidejs.com) for docs of latest version.
 
 ### Touch-friendly jQuery carousel slider. Designed to slide. No less, no more.
