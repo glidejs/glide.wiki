@@ -8,12 +8,6 @@ This is the best way. Easy to fetch, easy to update.
 npm install glidejs
 ```
 
-### Bower
-
-```bash
-bower install glidejs
-```
-
 ### Github
 
 Clone the repo and pick up what you need.
