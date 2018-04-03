@@ -19,7 +19,7 @@ bower install glidejs
 Clone the repo and pick up what you need.
 
 ```bash
-git clone 2.0 git@github.com:jedrzejchalubek/glidejs.git
+git clone 2.0 git@github.com:glidejs/glide.git
 ```
 
 ## Setup
